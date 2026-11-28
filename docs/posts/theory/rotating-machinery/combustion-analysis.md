@@ -165,9 +165,13 @@ $$\delta Q = \frac{1}{\gamma - 1}V\,\mathrm{d}p + \frac{\gamma}{\gamma - 1}p\,\m
 - <strong>压缩/膨胀段（无燃烧）</strong>：压力变化服从多变过程 $pV^{n} = \mathrm{const}$，微分得 $\mathrm{d}p = -n\,p\,\mathrm{d}V/V$。这段"该有的"压力变化可以预测；
 - **燃烧段**：实际压力减去"若不燃烧会有的压力"，差值折算成放热。
 
+这个公式回答的问题是：一步曲轴转角内的压力增量里，多少是"风箱本来就会有的"（多变容积项）、多少是"那撮火带来的"（燃烧放热项）？把增量拆成这两笔账，燃烧的份额才第一次从缸压曲线里被单独剥出来：
+
 把第 $i$ 个曲轴转角步长的压力增量分成两部分：
 
 $$\Delta p_i = \underbrace{\left(\Delta p_i\right)_{\mathrm{V}}}_{\text{多变容积项}} + \underbrace{\left(\Delta p_i\right)_{\mathrm{comb}}}_{\text{燃烧放热项}}$$
+
+这个公式回答的问题是：到某个曲轴转角为止，"那撮火"已经烧掉了几成？把逐角度的燃烧项一路累加再归一化，就得到 MFB 这条进度条——CA50 就是它爬到 50% 的时刻：
 
 容积项由多变关系给出 $\left(\Delta p_i\right)_{\mathrm{V}} = -n\,p_i\,\Delta V_i / V_i$，燃烧项就是实测压力增量扣除容积项后的剩余。由于压力增量正比于放热量（气缸容积变化不大时），把逐角度的燃烧项归一化累加，即得<strong>质量已燃分数（Mass Fraction Burned, MFB）</strong>曲线：
 

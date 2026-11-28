@@ -47,6 +47,8 @@ $$x(t) = \int_0^t v(\xi)\,d\xi + x_0 = \int_0^t\!\!\int_0^\xi a(\tau)\,d\tau\,d\
 
 物理意义：位移由加速度历程的双重积分加上初始条件 $v_0 t + x_0$ 两部分构成——初速度 $v_0$ 每积分一次就升级成线性趋势 $v_0 t$。
 
+这个公式回答的问题是：一个恒定的假加速度（哪怕只有万分之一 g），积分一次之后长成什么？答案是一条匀速上升的直线——$\varepsilon$ 不大，但它永不停歇：
+
 再看直流偏置（DC offset）$\varepsilon$ 的传播——放大器失调、传感器温漂、重力分量没对准都会引入。分两步推导，先积一次：
 
 $$a(t) = \varepsilon \;\Rightarrow\; v(t) = \int_0^t \varepsilon\,d\tau = \varepsilon\, t$$
