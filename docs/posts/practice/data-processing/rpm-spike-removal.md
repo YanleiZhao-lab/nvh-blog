@@ -118,9 +118,9 @@ $$\mathrm{MAD} = \operatorname{median}_{i \in W} \Big( \big| n_i - \operatorname
 
 其中 $W$ 为当前滑动窗口，$n_i$ 为窗口内第 $i$ 个脉冲间隔的平均转速（r/min）。
 
-</details>
-
 3. 偏离基准超过判定门槛（Spike_detection_threshold）的脉冲判为离群点（outlier），即毛刺；剔除后由剩余脉冲重新生成 RPM trace。
+
+</details>
 
 以中位数而非均值作为位置基准具有明确的统计意义：毛刺本身就是极端值，若以均值和标准差构造判据，基准会被毛刺自身拉偏；中位数与 MAD 对少量极端值不敏感。这也是该算法对"每转固定的规律毛刺"有效的原因——规律毛刺在窗口内始终是少数离群点。
 
