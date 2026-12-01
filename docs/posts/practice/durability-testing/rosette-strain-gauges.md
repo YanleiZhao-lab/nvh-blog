@@ -48,7 +48,7 @@ $$\varepsilon_{\theta} = \varepsilon_x \cos^2\theta + \varepsilon_y \sin^2\theta
 
 $$\varepsilon_{1,2} = \frac{\varepsilon_x + \varepsilon_y}{2} \pm \sqrt{\left(\frac{\varepsilon_x - \varepsilon_y}{2}\right)^2 + \left(\frac{\gamma_{xy}}{2}\right)^2}$$
 
-主方向角由下式给出，注意莫尔圆上的角度是物理角的两倍：
+这个公式回答的问题是：转到什么角度主应变出现？注意莫尔圆上的角度是物理角的两倍：
 
 $$\theta_p = \frac{1}{2} \arctan\!\left(\frac{\gamma_{xy}}{\varepsilon_x - \varepsilon_y}\right)$$
 
