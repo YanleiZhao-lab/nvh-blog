@@ -134,11 +134,11 @@ print("角域FFT：峰位置", "、".join(f"{ordr[i]:.2f} 阶" for i in k))
 
 $$x(\theta)=\hat{x}\,\sin\!\left(2\pi\left(k+\delta\right)\theta\right)$$
 
-第 $j$ 转带来的相移为 $2\pi\left(k+\delta\right)j$，其中整数部分 $2\pi k j$ 是 $2\pi$ 的整倍数、不影响相位，有效相移仅剩 $2\pi\delta j$——非同步性完全由小数部分 $\delta$ 决定。对 $N$ 转求循环平均（cycle averaging），相当于对 $N$ 个等相位步长 $2\pi\delta$ 的正弦分量求和：
+第 $j$ 转带来的相移为 $2\pi\left(k+\delta\right)j$，其中整数部分 $2\pi k j$ 是 $2\pi$ 的整倍数、不影响相位，有效相移仅剩 $2\pi\delta j$——非同步性完全由小数部分 $\delta$ 决定。对 $N$ 转求循环平均（cycle averaging）前先要问：把 $N$ 转逐一相加再除以 $N$，同步成分与非同步成分各自的命运是什么？这个公式回答的问题是：转与转之间相位持续漂移的非同步分量，$N$ 转累加后怎么互相抵消？答案是把平均拆成对 $N$ 个等相位步长 $2\pi\delta$ 的正弦分量求和：
 
 $$\bar{x}(\theta)=\frac{\hat{x}}{N}\sum_{j=0}^{N-1}\sin\!\left(2\pi\left(k+\delta\right)\theta+2\pi\delta j\right)$$
 
-用相量（几何级数）求和并取模，得到平均后与平均前的幅值比：
+用相量（几何级数）求和并取模。这个公式回答的问题是：转了 $N$ 转之后，那转与转之间相位持续漂移的非同步成分还剩多大幅度？答案是等相位步长 $2\pi\delta$ 的 $N$ 项几何级数取模——非同步成分按 $|\sin(N\pi\delta)/\sin(\pi\delta)|$ 的规律衰减，平均后与平均前的幅值比为：
 
 $$\frac{\left|\bar{x}\right|}{\hat{x}}=\frac{\left|\sin\!\left(N\pi\delta\right)\right|}{N\,\left|\sin\!\left(\pi\delta\right)\right|}\;\le\;\frac{1}{N\,\left|\sin\left(\pi\delta\right)\right|}$$
 

@@ -104,13 +104,13 @@ $$\frac{V}{F} = j\omega \cdot \frac{X}{F} = \frac{j\omega}{k - \omega^2 m + j\om
 
 *（图源：网络 侵删）*
 
-<strong>第三步，导纳到加速度导纳。</strong> 再乘一次 $j\omega$：
+<strong>第三步，导纳到加速度导纳。</strong> 再乘一次 $j\omega$。这个公式回答的问题是：从位移到加速度再升一级，曲线的"骨架"怎么变？答案是低频渐近线从 +20 dB/dec 抬到 +40 dB/dec——高频极限恰好落在 $1/m$ 上，质量线由此可读：
 
 $$\frac{A}{F} = j\omega \cdot \frac{V}{F} = \frac{-\omega^2}{k - \omega^2 m + j\omega c}$$
 
 $(j\omega)^2 = -\omega^2$，负号只是相位翻转，幅值以 +40 dB/dec 上升。验证高频极限：频率趋于无穷时分子分母都由 $\omega^2$ 主导，$\frac{-\omega^2}{-\omega^2 m} = \frac{1}{m}$。质量线读数就是 $1/m$，这正是用刚体模态质量线反推系统质量的原理。
 
-<strong>第四步，反演。</strong> 把上面三个式子各自取倒数，得到动刚度、机械阻抗、动质量。共振时正演形式的分母 $k - \omega^2 m + j\omega c$ 幅值最小（只剩 $j\omega_n c$），取倒数后峰就变成了**谷**：
+<strong>第四步，反演。</strong> 把上面三个式子各自取倒数，得到动刚度、机械阻抗、动质量。这个公式回答的问题是：把柔度翻过来读，共振峰变成了什么？答案是分母 $k - \omega^2 m + j\omega c$ 在共振处幅值最小（只剩 $j\omega_n c$），取倒数后峰就变成了**谷**：
 
 $$K_{dyn} = \frac{F}{X} = k - \omega^2 m + j\omega c$$
 

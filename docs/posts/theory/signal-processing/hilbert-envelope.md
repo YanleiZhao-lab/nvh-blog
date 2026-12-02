@@ -96,13 +96,13 @@ $$Z(f) = \begin{cases} 2\,X(f), & f > 0 \\ X(0), & f = 0 \\ 0, & f < 0 \end{case
 
 $$\mathrm{FTF} = \frac{f_r}{2}\left(1 - \frac{d}{D}\cos\alpha\right)$$
 
-滚动体随保持架公转，单位时间通过外圈任一点的次数等于保持架转频，故 $Z$ 个滚动体产生的外圈通过频率为 $\mathrm{BPFO} = Z \cdot \mathrm{FTF}$；内圈以 $f_r$ 旋转，滚动体相对内圈的通过率为 $f_r - \mathrm{FTF}$，故 $\mathrm{BPFI} = Z\,(f_r - \mathrm{FTF})$。展开即常用形式（单位均为 Hz）：
+滚动体随保持架公转，单位时间通过外圈任一点的次数等于保持架转频，故 $Z$ 个滚动体产生的外圈通过频率为 $\mathrm{BPFO} = Z \cdot \mathrm{FTF}$；内圈以 $f_r$ 旋转，滚动体相对内圈的通过率为 $f_r - \mathrm{FTF}$。这对背靠背的式子回答的问题是：把 FTF 的表达式代回、以几何比 $d/D$ 展开后，外圈与内圈通过频率各自的"查表即用"形式长什么样？答案是两式只差一个正负号——外圈随保持架"顺"转、内圈迎着滚动体"逆"转，展开即常用形式（单位均为 Hz）：
 
 $$\mathrm{BPFO} = \frac{Z}{2}\, f_r \left(1 - \frac{d}{D}\cos\alpha\right)$$
 
 $$\mathrm{BPFI} = \frac{Z}{2}\, f_r \left(1 + \frac{d}{D}\cos\alpha\right)$$
 
-滚动体缺陷随自转交替撞击内、外圈，其自转频率（缺陷单侧接触）为
+滚动体缺陷随自转交替撞击内、外圈。这个公式回答的问题是：第三个基准频率怎么来——滚动体自己转得多快？答案是再借一次纯滚动几何，节径与滚径之比 $D/2d$ 乘上转频，再扣掉保持架公转的修正项，得到缺陷撞击滚道的节奏，其自转频率（缺陷单侧接触）为：
 
 $$\mathrm{BSF} = \frac{D}{2d}\, f_r \left(1 - \left(\frac{d}{D}\cos\alpha\right)^{2}\right)$$
 

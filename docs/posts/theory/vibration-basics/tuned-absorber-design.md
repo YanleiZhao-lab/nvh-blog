@@ -124,7 +124,7 @@ $$m_{\mathrm{eff}}(\omega) = \frac{(k + j\,\omega\,c)\,m}{-m\,\omega^{2} + j\,\o
 
 $$m_{\mathrm{eq}} = \frac{1}{\psi_j^{2}\cdot 2\,j\,\omega_{d}}$$
 
-它需要两个模态模型产物：被调谐模态在附着点的**带标尺模态振型系数** $\psi_j$（按质量归一，即模态质量取 1 kg），以及该模态的**有阻尼固有频率** $\omega_d$（rad/s；所得 $m_{\mathrm{eq}}$ 单位 kg）。对驱动点（Driving Point，激励与响应同点）FRF，位移留数与等效质量的关系是 $A_{jj} = -j/(2\,\omega_d\,m_{\mathrm{eq}})$，反算即：
+它需要两个模态模型产物：被调谐模态在附着点的**带标尺模态振型系数** $\psi_j$（按质量归一，即模态质量取 1 kg），以及该模态的**有阻尼固有频率** $\omega_d$（rad/s；所得 $m_{\mathrm{eq}}$ 单位 kg）。对驱动点（Driving Point，激励与响应同点）FRF，位移留数与等效质量的关系是 $A_{jj} = -j/(2\,\omega_d\,m_{\mathrm{eq}})$。这个公式回答的问题是：标尺在振型系数里时，等效质量怎么从一条实测驱动点 FRF 直接反算？答案是取留数的虚部、乘上 $2\omega_d$ 再取负倒数——留数的"负虚部"恰好把质量顶到分母上，反算即：
 
 $$m_{\mathrm{eq}} = \frac{-1}{2\,\omega_d\,\mathrm{Im}(A_{jj})}$$
 

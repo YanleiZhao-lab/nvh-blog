@@ -85,13 +85,13 @@ $$\frac{A}{j\omega-\lambda} + \frac{A^{*}}{j\omega-\lambda^{*}} = \frac{2j\omega
 
 其中 $\omega_{n}^{2}=\sigma^{2}+\omega_{d}^{2}$ 为无阻尼固有频率的平方。通分把一对共轭分式合并为"常数分子 + 二阶多项式分母"——这正是单自由度位移导纳的结构。实模态留数 $A=j\,\mathrm{Im}(A)$ 为纯虚数，代入后分子化简为 $-2\,\omega_{d}\,\mathrm{Im}(A)$。看两个极限：
 
-**高频带外模态**（$\omega_{n}$ 远大于分析频带上限，带内 $\omega\ll\omega_{n}$）：分母 $\approx\omega_{n}^{2}$，贡献退化为与频率无关的实常数
+**高频带外模态**（$\omega_{n}$ 远大于分析频带上限，带内 $\omega\ll\omega_{n}$）。这个公式回答的问题是：共振远在带外高处的那些模态，在带内留下什么痕迹？答案是分母 $\approx\omega_{n}^{2}$、贡献退化为与频率无关的实常数——一根不随频率起伏的"刚度线"：
 
 $$\frac{A}{j\omega-\lambda} + \frac{A^{*}}{j\omega-\lambda^{*}} \approx -\frac{2\,\omega_{d}\,\mathrm{Im}(A)}{\omega_{n}^{2}}$$
 
 物理上，频率远高于分析频带的模态在带内表现为纯弹簧——位移与力同相、幅值近似不变，对应双对数图上斜率为零的"刚度线"。对所有高频带外模态求和，合并为一个系数 $UR_{ij}$（上残余项，残余刚度 Residual Stiffness）。
 
-**低频带外模态**（$\omega_{n}$ 远小于分析频带下限，带内 $\omega\gg\omega_{n}$）：分母 $\approx-\omega^{2}$，贡献退化为
+**低频带外模态**（$\omega_{n}$ 远小于分析频带下限，带内 $\omega\gg\omega_{n}$）。这个公式回答的问题是：共振远在带外低处的那些模态，在带内又是什么形态？答案是分母 $\approx-\omega^{2}$、贡献随 $1/\omega^{2}$ 增长——惯性主导的"质量线"，贡献退化为
 
 $$\frac{A}{j\omega-\lambda} + \frac{A^{*}}{j\omega-\lambda^{*}} \approx \frac{2\,\omega_{d}\,\mathrm{Im}(A)}{\omega^{2}}$$
 
