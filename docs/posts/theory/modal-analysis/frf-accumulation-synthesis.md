@@ -90,7 +90,7 @@ $$
 \mathrm{corr} = \frac{\left| \sum_i H^{*}_{s}(i)\,H_{m}(i) \right|^{2}}{\left( \sum_i \left|H_{s}(i)\right|^{2} \right)\left( \sum_i \left|H_{m}(i)\right|^{2} \right)}
 $$
 
-其中 $H_s(i)$ 为综合的 FRF 在谱线 $i$ 的复值，$H_m(i)$ 为测量的 FRF 在谱线 $i$ 的复值。以 LS error 表示对综合值规一化的误差，则：
+其中 $H_s(i)$ 为综合的 FRF 在谱线 $i$ 的复值，$H_m(i)$ 为测量的 FRF 在谱线 $i$ 的复值。以 LS error 表示对综合值规一化的误差。这个公式回答的问题是：综合的 FRF 与实测的 FRF 整体差百分之几？答案是逐谱线复数偏差取模平方、求和、开方、再除以综合值自身的能量——一个无量纲的百分比读数，则：
 
 ![FRF 综合的相关与误差计算式：相关是复共轭乘积的规一化，LS error 是对综合值规一化的偏差](/images/frf-accumulation-synthesis/correlation-error-eqs.png)
 
