@@ -123,7 +123,7 @@ $\delta_{pIo}$ 是每一对传声器通道的属性。探头受到机械冲击�
 
 *（图源：网络 侵删）*
 
-<strong>F1：声场瞬变指数（temporal variability index）</strong>，量化声场随时间的波动。取 $M$ 个短时平均声强 $I_{nk}$ 与总平均 $\bar{I}_n$ 的相对标准差：
+<strong>F1：声场瞬变指数（temporal variability index）</strong>，量化声场随时间的波动。这个公式回答的问题是：声源声称"稳定"，声场一分钟一分钟看真的稳吗？答案是拿 $M$ 个短时平均声强对总平均求相对标准差——起伏越大越不稳，取 $M$ 个短时平均声强 $I_{nk}$ 与总平均 $\bar{I}_n$ 的相对标准差：
 
 $$
 F_1 = \frac{1}{\bar{I}_n}\sqrt{\frac{1}{M-1}\sum_{k=1}^{M}\left(I_{nk} - \bar{I}_n\right)^2}

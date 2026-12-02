@@ -161,7 +161,7 @@ $$
 \mathrm{STL} = 10\,\lg\frac{I_i S_i}{I_t S_t} = \left(L_{I_i} - L_{I_t}\right) + 10\,\lg\frac{S_i}{S_t} \quad \mathrm{dB}
 $$
 
-其中 $S_i$、$S_t$ 分别为入射面积与透射面积（m²），$L_{I_i}$、$L_{I_t}$ 为相应的声强级（dB，基准 $1\,\mathrm{pW/m^2}$）。入射侧为扩散声场，声波从各方向随机入射，界面上的入射声强与均方声压满足 $I_i = \overline{p^2}/(4\rho c)$——分母中的因子 4 来自随机入射方向的平均（法向入射平面波为 $\overline{p^2}/\rho c$）。把均方声压换算为声压级 $L_{P_i}$（dB，基准 $20\,\mu\mathrm{Pa}$）、声强换算为声强级，并取空气特性阻抗 $\rho c \approx 415\ \mathrm{N{\cdot}s/m^3}$，单位换算并入的常数项为
+其中 $S_i$、$S_t$ 分别为入射面积与透射面积（m²），$L_{I_i}$、$L_{I_t}$ 为相应的声强级（dB，基准 $1\,\mathrm{pW/m^2}$）。入射侧为扩散声场，声波从各方向随机入射，界面上的入射声强与均方声压满足 $I_i = \overline{p^2}/(4\rho c)$——分母中的因子 4 来自随机入射方向的平均（法向入射平面波为 $\overline{p^2}/\rho c$）。把均方声压换算为声压级 $L_{P_i}$（dB，基准 $20\,\mu\mathrm{Pa}$）、声强换算为声强级，并取空气特性阻抗 $\rho c \approx 415\ \mathrm{N{\cdot}s/m^3}$。这个公式回答的问题是：声压级换声强级时，为什么冒出一个固定的负数？答案是参考声压与参考声强并不严格配套，扩散场的"除以 4"还要再折一道——单位换算并入的常数项为
 
 $$
 10\,\lg\frac{4\rho c \cdot I_{\mathrm{ref}}}{p_{\mathrm{ref}}^2} \approx 6.18 \ \mathrm{dB}
