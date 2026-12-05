@@ -85,7 +85,7 @@ FDS 计算需要一组材料参数：Q 因子或阻尼、应力/位移常数 K�
 - <strong>总时长（Total Time）</strong>：台架试验运行的秒数或小时数，应短于产品实际寿命（否则谈不上加速）
 - <strong>材料定义（Automatic/Manual）</strong>：Automatic 直接沿用前面算 FDS 的材料参数（默认，且除 b 以外的参数会互相抵消）；Manual 手选材料时不能与算 FDS 时不同，否则当量关系失效
 
-用体检的类比说：检查项目已经合并定了（损伤目标不变），这一步是把处方开成"每次剂量抬高一点、检查次数减下来"的最省时间版本——这一步回答的核心问题是：<strong>时长缩短多少，量级要抬高多少，损伤才刚好相等？</strong> 设台架与现场的量级比为 E（夸大因子，Exaggeration Factor）、时长比为 1/E^b（时间缩减因子，Time Reduction Factor），等损伤条件给出两者的兑换关系：
+用体检的类比说：检查项目已经合并定了（损伤目标不变），这一步是把处方开成"每次剂量抬高一点、检查次数减下来"的最省时间版本——这个公式回答的问题是：<strong>时长缩短多少，量级要抬高多少，损伤才刚好相等？</strong> 设台架与现场的量级比为 E（夸大因子，Exaggeration Factor）、时长比为 1/E^b（时间缩减因子，Time Reduction Factor），等损伤条件给出两者的兑换关系：
 
 $$D_{\text{bench}} = D_{\text{field}} \;\Longleftrightarrow\; \left(\frac{A_{\text{bench}}}{A_{\text{field}}}\right)^{b} \cdot \frac{T_{\text{bench}}}{T_{\text{field}}} = 1 \;\Longleftrightarrow\; E^{b} = \frac{T_{\text{field}}}{T_{\text{bench}}}$$
 
