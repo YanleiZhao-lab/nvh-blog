@@ -16,7 +16,8 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'icon', href: '/logo.svg' }],
-    ['meta', { name: 'theme-color', content: '#f7f8f7' }],
+    ['meta', { name: 'theme-color', media: '(prefers-color-scheme: light)', content: '#faf9f6' }],
+    ['meta', { name: 'theme-color', media: '(prefers-color-scheme: dark)', content: '#13191c' }],
   ],
 
   themeConfig: {
@@ -37,7 +38,10 @@ export default defineConfig({
       { text: '博客', link: '/posts/' },
       { text: '导航', link: '/nav/' },
       { text: '关于', link: '/about' },
-      { text: '主站', link: 'https://www.nvhtest.cn' },
+      { text: '主站', link: 'https://www.nvhtest.cn/' },
+      { text: '前沿日报', link: 'https://news.nvhtest.cn/' },
+      { text: 'SkillHub', link: 'https://www.nvhtest.cn/skillhub/' },
+      { text: '服务状态', link: 'https://status.nvhtest.cn/' },
     ],
 
     // 自动侧边栏
