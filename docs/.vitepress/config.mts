@@ -4,10 +4,10 @@ import { generateSidebar } from 'vitepress-sidebar'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'NVH Test',
-  description: '工程研究与知识社区',
+  title: 'NVH Lab 工程知识库',
+  description: '全行业声学、振动模态、信号处理与多通道测试采集工程知识库',
   lastUpdated: true,
-  appearance: 'light',
+  appearance: 'dark',
   base: '/blog/',
   cleanUrls: false,
   sitemap: {
@@ -15,14 +15,14 @@ export default defineConfig({
   },
 
   head: [
-    ['link', { rel: 'icon', href: '/logo.svg' }],
-    ['meta', { name: 'theme-color', media: '(prefers-color-scheme: light)', content: '#faf9f6' }],
-    ['meta', { name: 'theme-color', media: '(prefers-color-scheme: dark)', content: '#13191c' }],
+    ['link', { rel: 'icon', href: '/blog/logo.svg', type: 'image/svg+xml' }],
+    ['meta', { name: 'theme-color', media: '(prefers-color-scheme: light)', content: '#f5f2eb' }],
+    ['meta', { name: 'theme-color', media: '(prefers-color-scheme: dark)', content: '#0e0c0a' }],
   ],
 
   themeConfig: {
     logo: '/logo.svg',
-    siteTitle: 'NVH Test',
+    siteTitle: 'NVH Lab°',
 
     // 未发布文章的预告链接白名单（写作 cron 分批发布系列文时防构建失败）
     // 发布后自动变真链接；真死链仍会被构建拦截
@@ -34,14 +34,12 @@ export default defineConfig({
     ],
 
     nav: [
-      { text: '首页', link: '/' },
-      { text: '博客', link: '/posts/' },
-      { text: '导航', link: '/nav/' },
-      { text: '关于', link: '/about' },
       { text: '主站', link: 'https://www.nvhtest.cn/' },
-      { text: '前沿日报', link: 'https://news.nvhtest.cn/' },
-      { text: 'SkillHub', link: 'https://www.nvhtest.cn/skillhub/' },
-      { text: '服务状态', link: 'https://status.nvhtest.cn/' },
+      { text: '工程知识', link: '/posts/' },
+      { text: '工程工具', link: 'https://www.nvhtest.cn/engineering/' },
+      { text: '技术前沿', link: 'https://news.nvhtest.cn/' },
+      { text: '工程社区', link: 'https://forum.nvhtest.cn/' },
+      { text: '关于我们', link: 'https://www.nvhtest.cn/about/' },
     ],
 
     // 自动侧边栏
@@ -99,8 +97,8 @@ export default defineConfig({
     },
 
     footer: {
-      message: '基于 VitePress + 飞书同步 + Docker 部署',
-      copyright: `Copyright © 2024-${new Date().getFullYear()} NVH Test`,
+      message: '全行业 NVH 声学与振动工程研究知识库',
+      copyright: `© 2024-${new Date().getFullYear()} 云跃川智能科技有限公司 · NVH Lab by NVH Test`,
     },
 
     sidebarMenuLabel: '目录',
