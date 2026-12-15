@@ -64,6 +64,16 @@ provide('toggle-appearance', async ({ clientX: x, clientY: y }: MouseEvent) => {
 <template>
   <DefaultTheme.Layout v-bind="$attrs">
     <template #doc-footer-before>
+      <div class="nvh-community-bridge" aria-label="工程社区讨论联动">
+        <div class="nvh-community-bridge__text">
+          <strong>对本文测试条件、信号处理参数或工程案例有疑问？</strong>
+          <span>欢迎前往 NVH 工程问答论坛发帖交流，与跨行业工程师同行共同复核与讨论。</span>
+        </div>
+        <div class="nvh-community-bridge__actions">
+          <a class="nvh-cb-primary" href="https://forum.nvhtest.cn/" target="_blank" rel="noopener">去工程论坛讨论本文 &rarr;</a>
+          <a class="nvh-cb-ghost" href="https://www.nvhtest.cn/community/">知识社区中心</a>
+        </div>
+      </div>
       <backtotop />
     </template>
     <template #layout-top>
@@ -108,5 +118,65 @@ provide('toggle-appearance', async ({ clientX: x, clientY: y }: MouseEvent) => {
 /* 修正因视图过渡导致的月牙图标偏移 */
 .VPSwitchAppearance .check .icon {
   top: -2px;
+}
+
+.nvh-community-bridge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.25rem;
+  margin: 2.25rem 0 1.25rem;
+  padding: 1.1rem 1.35rem;
+  border-radius: 12px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+.nvh-community-bridge__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  max-width: 52ch;
+}
+.nvh-community-bridge__text strong {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+.nvh-community-bridge__text span {
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+.nvh-community-bridge__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.nvh-cb-primary,
+.nvh-cb-ghost {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.95rem;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+.nvh-cb-primary {
+  background: var(--vp-c-brand-1);
+  color: #0e0c0a !important;
+}
+.nvh-cb-primary:hover {
+  opacity: 0.88;
+}
+.nvh-cb-ghost {
+  border: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-1) !important;
+  background: transparent;
+}
+.nvh-cb-ghost:hover {
+  border-color: var(--vp-c-brand-1);
 }
 </style>

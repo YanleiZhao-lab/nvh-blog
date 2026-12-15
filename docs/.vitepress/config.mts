@@ -36,11 +36,11 @@ export default defineConfig({
     nav: [
       { text: '主站', link: 'https://www.nvhtest.cn/' },
       { text: '智能平台', link: 'https://www.nvhtest.cn/platform/' },
-      { text: '工程知识', link: '/posts/' },
-      { text: '工程工具', link: 'https://www.nvhtest.cn/engineering/' },
+      { text: '在线分析', link: 'https://www.nvhtest.cn/engineering/' },
+      { text: '知识社区', link: 'https://www.nvhtest.cn/community/' },
+      { text: '文章目录', link: '/posts/' },
+      { text: '工程论坛', link: 'https://forum.nvhtest.cn/' },
       { text: '技术前沿', link: 'https://news.nvhtest.cn/' },
-      { text: '工程社区', link: 'https://forum.nvhtest.cn/' },
-      { text: '关于我们', link: 'https://www.nvhtest.cn/about/' },
     ],
 
     // 自动侧边栏
