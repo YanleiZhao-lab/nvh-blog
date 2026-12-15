@@ -35,6 +35,7 @@ export default defineConfig({
 
     nav: [
       { text: '主站', link: 'https://www.nvhtest.cn/' },
+      { text: '智能平台', link: 'https://www.nvhtest.cn/platform/' },
       { text: '工程知识', link: '/posts/' },
       { text: '工程工具', link: 'https://www.nvhtest.cn/engineering/' },
       { text: '技术前沿', link: 'https://news.nvhtest.cn/' },
