@@ -27,7 +27,7 @@ features:
     details: 智能分析桌面引擎、TDM 试验数据管理、企业定制化 NVH 知识库 MCP、12 通道采集硬件原型与全行业工程服务
     link: https://www.nvhtest.cn/platform/
   - title: 在线分析
-    details: 免上传浏览器本地 WAV 声振分析试用台：时域波形回放、FFT 频谱、STFT 瀑布彩图与 1/3 倍频程实时计算
+    details: 在本地预览 WAV 波形，仅上传选中片段，由云端生成时域波形、FFT 频谱、STFT 瀑布彩图与 1/3 倍频程图
     link: https://www.nvhtest.cn/engineering/
   - title: 知识社区
     details: 融合 184+ 篇工程技术博客与 NVH 同行问答论坛的一体化声振知识中心，从方法阅读直达同行讨论
@@ -37,8 +37,8 @@ features:
     link: https://forum.nvhtest.cn/
   - title: 技术前沿
     details: 跨行业 NVH 声振学术论文雷达与技术日报、周报、月报持续追踪
-    link: https://news.nvhtest.cn/
+    link: https://news.nvhtest.cn/all
   - title: 联系合作
-    details: 云跃川智能科技有限公司支持软硬一体或单模块采购、首批实验室试点与企业内网定制部署
+    details: 支持软硬一体或单模块采购、首批实验室试点与企业内网定制部署
     link: https://www.nvhtest.cn/contact/
 ---

@@ -7,18 +7,18 @@ next: false
 
 # 关于本站
 
-**NVH Test**（www.nvhtest.cn）是围绕 **NVH 工程**（Noise / Vibration / Harshness，噪声、振动与声振粗糙度）搭建的个人技术站群：博客 + 论坛 + 刷题 + 技能库 + 监控一体，内容以公开技术资料与相关理论手册为底料，公式推导与 Python 演示齐备。
+**NVH Lab** 是 NVH Test 的工程知识库，收录声学、振动、模态与信号处理的理论推导、现场测试经验和 Python 示例。
 
 ## 站点地图
 
 | 站点 | 地址 | 说明 |
 |---|---|---|
-| 博客 | [www.nvhtest.cn/blog/](https://www.nvhtest.cn/blog/) | 120+ 篇 NVH 理论与实操文章 |
-| 论坛 | [forum.nvhtest.cn](https://forum.nvhtest.cn/) | Discourse 社区 |
-| 刷题 | [www.nvhtest.cn/quiz/](https://www.nvhtest.cn/quiz/) | 邀请制刷题平台 |
-| 技能库 | [www.nvhtest.cn/skillhub/](https://www.nvhtest.cn/skillhub/) | 120 个 AI Agent 技能包 |
-| 监控 | [status.nvhtest.cn](https://status.nvhtest.cn/) | 服务在线状态 |
-| 收藏 | [www.nvhtest.cn/nvh/github/](https://www.nvhtest.cn/nvh/github/) | GitHub 项目与 MCP 工具精选 |
+| 博客 | [工程知识库](/posts/) | NVH 理论与实操文章 |
+| 论坛 | [工程社区](https://forum.nvhtest.cn/) | 提问与交流 |
+| 技术前沿 | [最新动态](https://news.nvhtest.cn/all) | 行业与研究资讯 |
+| 在线分析 | [WAV 分析台](https://www.nvhtest.cn/engineering/) | 本地预览，选段上传 |
+
+原创内容 © YanleiZhao，按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 授权。第三方插图版权归原权利人所有。
 
 ## 内容说明
 

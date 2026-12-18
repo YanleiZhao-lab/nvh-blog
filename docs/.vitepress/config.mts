@@ -40,7 +40,7 @@ export default defineConfig({
       { text: '知识社区', link: 'https://www.nvhtest.cn/community/' },
       { text: '文章目录', link: '/posts/' },
       { text: '工程论坛', link: 'https://forum.nvhtest.cn/' },
-      { text: '技术前沿', link: 'https://news.nvhtest.cn/' },
+      { text: '技术前沿', link: 'https://news.nvhtest.cn/all' },
     ],
 
     // 自动侧边栏
@@ -99,7 +99,7 @@ export default defineConfig({
 
     footer: {
       message: '全行业 NVH 声学与振动工程研究知识库',
-      copyright: `© 2024-${new Date().getFullYear()} 云跃川智能科技有限公司 · NVH Lab by NVH Test`,
+      copyright: `© 2024-${new Date().getFullYear()} NVH Lab by NVH Test · 原创内容 © YanleiZhao · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>`,
     },
 
     sidebarMenuLabel: '目录',
