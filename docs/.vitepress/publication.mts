@@ -35,18 +35,27 @@ export async function publishCatalog({ outDir }: SiteConfig) {
         !url.pathname.endsWith('/index.html')) urls.add(url.origin + url.pathname)
   }
   if (!urls.size) throw Error('Empty article directory')
+  const summaries = new Set<string>()
   const items = []
   for (const url of urls) {
     const file = decodeURIComponent(url.slice(base.length))
     const page = load(await readFile(join(outDir, file), 'utf8'))
     const title = page('.vp-doc h1').first().find('.header-anchor').remove().end().text().trim()
-    const body = page('.vp-doc p').toArray().map(p => page(p).text().trim()).find(t => t.length >= 20)
+    // Only prose following the article title. Metadata, navigation, callouts and
+    // the community footer also contain paragraphs, but are outside this scope.
+    const body = page('.vp-doc h1 ~ p, .vp-doc h1 ~ blockquote > p').toArray()
+      .filter(p => !page(p).closest('.word, .word__items, nav, footer, aside, .nvh-community-bridge').length)
+      .map(p => page(p).text().replace(/\s+/g, ' ').trim())
+      .find(t => t.length >= 20 && !/^(更新|字数|时长)\s*[:：]/.test(t))
     if (!title || !body || page('link[rel=canonical]').attr('href') !== url ||
         page('meta[http-equiv=refresh],meta[name=robots][content*=noindex]').length) {
       throw Error(`Invalid article: ${file}`)
     }
+    const description = Array.from(body).slice(0, 240).join('').trimEnd()
+    if (summaries.has(description)) throw Error(`Duplicate article description: ${file}`)
+    summaries.add(description)
     items.push(`<item><title>${xml(title)}</title><link>${xml(url)}</link>` +
-      `<guid isPermaLink="true">${xml(url)}</guid><description>${xml(body.slice(0, 240))}</description></item>`)
+      `<guid isPermaLink="true">${xml(url)}</guid><description>${xml(description)}</description></item>`)
   }
   await writeFile(join(outDir, 'article-count.json'), JSON.stringify({ count: items.length }))
   await writeFile(join(outDir, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8"?>
