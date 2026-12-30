@@ -11,7 +11,7 @@ import notice from "./notice.vue"
 import bsz from "./bsz.vue"
 import GiscusComment from "./GiscusComment.vue"
 
-const { isDark } = useData()
+const { isDark, page } = useData()
 
 const enableTransitions = () =>
   'startViewTransition' in document &&
@@ -70,8 +70,12 @@ provide('toggle-appearance', async ({ clientX: x, clientY: y }: MouseEvent) => {
           <span>欢迎前往 NVH 工程问答论坛发帖交流，与跨行业工程师同行共同复核与讨论。</span>
         </div>
         <div class="nvh-community-bridge__actions">
+          <a v-if="page.relativePath.endsWith('/order-tracking-sampling.md')" class="nvh-cb-ghost" href="https://www.nvhtest.cn/engineering/#edrive">看电驱升速图谱</a>
+          <a v-else-if="page.relativePath.endsWith('/hilbert-envelope.md')" class="nvh-cb-ghost" href="https://www.nvhtest.cn/engineering/#comp">看压缩机冲击图谱</a>
+          <a v-else class="nvh-cb-ghost" href="https://www.nvhtest.cn/engineering/#edrive">免登录看谱</a>
           <a class="nvh-cb-primary" href="https://forum.nvhtest.cn/" target="_blank" rel="noopener">去工程论坛讨论本文 &rarr;</a>
           <a class="nvh-cb-ghost" href="https://www.nvhtest.cn/community/">知识社区中心</a>
+          <a class="nvh-cb-ghost" href="https://news.nvhtest.cn/all">技术前沿</a>
         </div>
       </div>
       <backtotop />

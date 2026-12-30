@@ -62,3 +62,22 @@
 .VPDoc h1 { background: none; -webkit-text-fill-color: currentColor; color: var(--vp-c-text-1); }
 .vp-doc blockquote { border-radius: 3px; border-left: 3px solid var(--vp-c-brand-1); background: var(--vp-c-bg-soft); }
 @media (prefers-reduced-motion: reduce) { .VPHome .VPFeatures .items .item { transition: none; } }
+
+/* Leave room for both navigation bars after a deep link. */
+.vp-doc .topic-anchor { display: block; scroll-margin-top: 8.5rem; }
+.vp-doc :is(p, li) { line-height: 1.9; overflow-wrap: anywhere; }
+.vp-doc :is(h1, h2, h3) { line-height: 1.45; text-wrap: pretty; }
+.vp-doc :is(h2, h3) { scroll-margin-top: 7rem; }
+.VPDoc .content-container { max-width: 46rem; }
+.VPDoc .nvh-community-bridge__actions { flex-wrap: wrap; }
+:is(.VPDoc, .VPNav, .VPSidebar) :is(a, button):focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .vp-doc h1 { font-size: 1.55rem; }
+  .vp-doc h2 { font-size: 1.3rem; margin-top: 2rem; }
+  .vp-doc ul { padding-left: 1.15rem; }
+  .vp-doc li + li { margin-top: .65rem; }
+  .VPDoc .nvh-community-bridge__actions a { min-height: 44px; white-space: normal; }
+}

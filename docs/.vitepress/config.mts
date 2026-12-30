@@ -1,3 +1,4 @@
+import { canonical, publishCatalog, sectionId } from './publication.mts'
 import { defineConfig } from 'vitepress'
 import mathjax3 from 'markdown-it-mathjax3'
 import { generateSidebar } from 'vitepress-sidebar'
@@ -7,6 +8,7 @@ export default defineConfig({
   title: 'NVH Lab 工程知识库',
   description: '全行业声学、振动模态、信号处理与多通道测试采集工程知识库',
   lastUpdated: true,
+  router: { prefetchLinks: false },
   appearance: 'dark',
   base: '/blog/',
   cleanUrls: false,
@@ -14,7 +16,16 @@ export default defineConfig({
     hostname: 'https://www.nvhtest.cn/blog/',
   },
 
+  buildConcurrency: 4,
+  buildEnd: publishCatalog,
+  transformPageData({ relativePath, frontmatter }) {
+    if (relativePath === '404.md') return
+    frontmatter.head ??= []
+    frontmatter.head.push(['link', { rel: 'canonical', href: canonical(relativePath) }])
+    if (frontmatter.draft) frontmatter.head.push(['meta', { name: 'robots', content: 'noindex' }])
+  },
   head: [
+    ['link', { rel: 'alternate', type: 'application/rss+xml', href: 'https://www.nvhtest.cn/rss.xml' }],
     ['link', { rel: 'icon', href: '/blog/logo.svg', type: 'image/svg+xml' }],
     ['meta', { name: 'theme-color', media: '(prefers-color-scheme: light)', content: '#f5f2eb' }],
     ['meta', { name: 'theme-color', media: '(prefers-color-scheme: dark)', content: '#0e0c0a' }],
@@ -123,6 +134,12 @@ export default defineConfig({
     },
     config: (md) => {
       md.use(mathjax3)
+      const open = md.renderer.rules.heading_open
+      md.renderer.rules.heading_open = (tokens, idx, options, env, self) => {
+        const html = open ? open(tokens, idx, options, env, self) : self.renderToken(tokens, idx, options)
+        const id = env.relativePath === 'posts/index.md' && sectionId(tokens[idx + 1].content)
+        return id ? `${html}<span class="topic-anchor" id="${id}"></span>` : html
+      }
       md.renderer.rules.heading_close = (tokens, idx, options, env, slf) => {
         let htmlResult = slf.renderToken(tokens, idx, options)
         if (tokens[idx].tag === 'h1') htmlResult += `<ArticleMetadata />`

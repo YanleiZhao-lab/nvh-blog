@@ -7,7 +7,7 @@ titleTemplate: 全行业声学与振动工程研究
 hero:
   name: NVH Lab 工程知识库
   text: "从测试数据中，找到工程答案"
-  tagline: 全行业声学、结构模态、信号处理与多通道测试采集实录 — 184+ 篇工程文章持续更新
+  tagline: 全行业声学、结构模态、信号处理与多通道测试采集实录
   image:
     src: /back.svg
     alt: NVH Lab 工程知识库
@@ -30,7 +30,7 @@ features:
     details: 在本地预览 WAV 波形，仅上传选中片段，由云端生成时域波形、FFT 频谱、STFT 瀑布彩图与 1/3 倍频程图
     link: https://www.nvhtest.cn/engineering/
   - title: 知识社区
-    details: 融合 184+ 篇工程技术博客与 NVH 同行问答论坛的一体化声振知识中心，从方法阅读直达同行讨论
+    details: 按主题阅读工程文章，带着工况、测点与图谱到论坛讨论
     link: https://www.nvhtest.cn/community/
   - title: 工程问答论坛
     details: 围绕航空航天、新能源电驱、重工轨交、智能家电、汽车底盘与高校科研的声振问题公开讨论社区
